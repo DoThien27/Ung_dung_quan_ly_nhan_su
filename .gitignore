@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+out/
+
+# Local backups & logs (keep folder structure)
+backups/*.sql
+backups/*.zip
+*.log
+
+# IDE & OS files
+.gemini/
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.zip

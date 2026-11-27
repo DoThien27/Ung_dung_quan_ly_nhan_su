@@ -1,0 +1,61 @@
+{
+  "name": "quan-ly-nhan-su",
+  "version": "1.1.0",
+  "description": "Ứng dụng Quản lý nhân sự Desktop (MySQL Online)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder --win",
+    "package": "electron-packager . QuanLyNhanSu --platform=win32 --arch=x64 --out=dist --overwrite",
+    "seed": "node src/database/seed.js",
+    "test": "node src/database/khaoSatTest.js"
+  },
+  "keywords": [
+    "electron",
+    "hrm",
+    "mysql",
+    "quan-ly-nhan-su"
+  ],
+  "author": "BTL-CNPM",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "mysql2": "^3.20.0"
+  },
+  "devDependencies": {
+    "@electron/rebuild": "^4.0.3",
+    "electron": "^29.4.6",
+    "electron-builder": "^24.13.3",
+    "electron-packager": "^17.1.2"
+  },
+  "build": {
+    "appId": "com.btlcnpm.quanlynhansu",
+    "productName": "QuanLyNhanSu",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "portable",
+      "icon": "assets/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "installerIcon": "assets/icon.png",
+      "uninstallerIcon": "assets/icon.png",
+      "installerHeaderIcon": "assets/icon.png",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Quản Lý Nhân Sự"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer/**/*",
+      "src/**/*",
+      "assets/**/*"
+    ]
+  }
+}

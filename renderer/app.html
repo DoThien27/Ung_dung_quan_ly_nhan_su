@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'">
+  <title>HRM - Hệ thống Quản trị Nhân sự</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<div id="ung-dung">
+
+  <!-- ===== SIDEBAR ===== -->
+  <aside id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+          <circle cx="9" cy="7" r="4"></circle>
+          <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <div class="logo-title-wrap">
+          <h1>HRM</h1>
+        </div>
+        <p>Quản trị Nhân sự</p>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav" id="sidebar-nav">
+      <!-- Trang chủ (Chỉ dành cho Admin và Giám Đốc) -->
+      <div class="nav-item active director-only" data-page="trang-chu" id="nav-trang-chu">
+        <span class="nav-icon-badge badge-blue">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+        </span>
+        <span class="nav-label">Trang chủ</span>
+      </div>
+
+      <!-- Phân hệ Nhân sự -->
+      <div class="nav-group-label">
+        <span class="nav-group-title">QUẢN LÝ NHÂN SỰ</span>
+        <span class="nav-group-line"></span>
+      </div>
+      <div class="nav-item" data-page="nhan-vien" id="nav-nhan-vien">
+        <span class="nav-icon-badge badge-purple">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+        </span>
+        <span class="nav-label">Hồ sơ nhân sự</span>
+      </div>
+      <div class="nav-item" data-page="hop-dong" id="nav-hop-dong">
+        <span class="nav-icon-badge badge-indigo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+        </span>
+        <span class="nav-label">Hợp đồng LĐ</span>
+      </div>
+      <div class="nav-item" data-page="cham-cong" id="nav-cham-cong">
+        <span class="nav-icon-badge badge-emerald">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+        </span>
+        <span class="nav-label">Chấm công</span>
+      </div>
+      <div class="nav-item" data-page="nghi-phep" id="nav-nghi-phep">
+        <span class="nav-icon-badge badge-amber">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path></svg>
+        </span>
+        <span class="nav-label">Nghỉ phép</span>
+      </div>
+      <div class="nav-item" data-page="bang-luong" id="nav-bang-luong">
+        <span class="nav-icon-badge badge-teal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line><circle cx="7" cy="15" r="1.5"></circle><line x1="12" y1="15" x2="17" y2="15"></line></svg>
+        </span>
+        <span class="nav-label">Bảng lương</span>
+      </div>
+
+      <!-- Phân hệ Quản trị & Báo cáo -->
+      <div class="nav-group-label admin-only director-only manager-only">
+        <span class="nav-group-title">HỆ THỐNG & BÁO CÁO</span>
+        <span class="nav-group-line"></span>
+      </div>
+      <div class="nav-item admin-only" data-page="phong-ban" id="nav-phong-ban">
+        <span class="nav-icon-badge badge-sky">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16"></path><path d="M7 22V4a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v18"></path><line x1="10" y1="8" x2="10.01" y2="8"></line><line x1="14" y1="8" x2="14.01" y2="8"></line><line x1="10" y1="13" x2="10.01" y2="13"></line><line x1="14" y1="13" x2="14.01" y2="13"></line></svg>
+        </span>
+        <span class="nav-label">Phòng ban</span>
+      </div>
+      <div class="nav-item admin-only" data-page="chuc-vu" id="nav-chuc-vu">
+        <span class="nav-icon-badge badge-rose">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+        </span>
+        <span class="nav-label">Danh mục chức danh</span>
+      </div>
+      <div class="nav-item admin-only" data-page="tai-khoan" id="nav-tai-khoan">
+        <span class="nav-icon-badge badge-yellow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+        </span>
+        <span class="nav-label">Quản trị tài khoản</span>
+      </div>
+      <div class="nav-item director-only manager-only" data-page="bao-cao" id="nav-bao-cao">
+        <span class="nav-icon-badge badge-fuchsia">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+        </span>
+        <span class="nav-label">Báo cáo</span>
+      </div>
+      <div class="nav-item admin-only" data-page="lich-su" id="nav-lich-su">
+        <span class="nav-icon-badge badge-slate">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+        </span>
+        <span class="nav-label">Nhật ký hoạt động</span>
+      </div>
+      <div class="nav-item admin-only" data-page="sao-luu" id="nav-sao-luu">
+        <span class="nav-icon-badge badge-cyan">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+        </span>
+        <span class="nav-label">Sao lưu dữ liệu</span>
+      </div>
+    </nav>
+
+    <div class="sidebar-user">
+      <div class="user-card" id="user-card">
+        <div class="user-profile-header">
+          <div class="user-avatar-wrap">
+            <div class="user-avatar" id="user-avatar">?</div>
+            <span class="user-status-dot" title="Đang trực tuyến"></span>
+          </div>
+          <div class="user-info">
+            <div class="user-name" id="user-name">Đang tải...</div>
+            <div class="user-role" id="user-role">-</div>
+          </div>
+        </div>
+        <button class="btn-logout" id="btn-dang-xuat" title="Đăng xuất khỏi hệ thống">
+          <svg class="logout-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+            <polyline points="16 17 21 12 16 7"></polyline>
+            <line x1="21" y1="12" x2="9" y2="12"></line>
+          </svg>
+          <span class="logout-text">Đăng xuất</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content">
+    <header id="header">
+      <div class="header-title">
+        <h2 id="header-tieu-de">Trang chủ</h2>
+        <p id="header-mo-ta">Tổng quan hệ thống</p>
+      </div>
+      <div class="header-actions" id="header-actions"></div>
+    </header>
+
+    <div id="page-container">
+      <!-- Content duoc render o day boi JS -->
+      <div id="trang-chu-page" class="page-section"></div>
+      <div id="nhan-vien-page" class="page-section hidden"></div>
+      <div id="phong-ban-page" class="page-section hidden"></div>
+      <div id="chuc-vu-page" class="page-section hidden"></div>
+      <div id="cham-cong-page" class="page-section hidden"></div>
+      <div id="nghi-phep-page" class="page-section hidden"></div>
+      <div id="hop-dong-page" class="page-section hidden"></div>
+      <div id="bang-luong-page" class="page-section hidden"></div>
+      <div id="bao-cao-page" class="page-section hidden"></div>
+      <div id="tai-khoan-page" class="page-section hidden"></div>
+      <div id="lich-su-page" class="page-section hidden"></div>
+      <div id="sao-luu-page" class="page-section hidden"></div>
+    </div>
+  </main>
+</div>
+
+<!-- ===== MODAL OVERLAY (dung chung) ===== -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="modal" role="dialog" aria-modal="true">
+    <div class="modal-header">
+      <div class="modal-title" id="modal-tieu-de">Modal Title</div>
+      <button class="btn-close" id="btn-dong-modal" aria-label="Đóng modal">✕</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-footer" id="modal-footer"></div>
+  </div>
+</div>
+
+<!-- ===== CONFIRM DIALOG ===== -->
+<div class="modal-overlay" id="confirm-overlay">
+  <div class="modal modal-sm" id="confirm-modal">
+    <div class="modal-body">
+      <div class="confirm-dialog">
+        <div class="confirm-icon" id="confirm-icon">⚠️</div>
+        <h3 id="confirm-title">Bạn có chắc không?</h3>
+        <p id="confirm-message">Hành động này không thể hoàn tác.</p>
+      </div>
+    </div>
+    <div class="modal-footer" style="justify-content:center; gap:12px">
+      <button class="btn btn-secondary" id="btn-confirm-huy">Bỏ qua</button>
+      <button class="btn btn-danger" id="btn-confirm-ok">Xác nhận thực hiện</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== TOAST CONTAINER ===== -->
+<div id="toast-container"></div>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="js/app.js"></script>
+<script src="js/pagination.js"></script>
+<script src="js/nhanVien.js"></script>
+<script src="js/phongBan.js"></script>
+<script src="js/chucVu.js"></script>
+<script src="js/chamCong.js"></script>
+<script src="js/nghiPhep.js"></script>
+<script src="js/hopDong.js"></script>
+<script src="js/bangLuong.js"></script>
+<script src="js/baoCao.js"></script>
+<script src="js/taiKhoan.js"></script>
+<script src="js/lichSu.js"></script>
+<script src="js/saoLuu.js"></script>
+</body>
+</html>
